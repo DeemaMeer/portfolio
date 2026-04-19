@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Dema Meerasaad</title>  
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">  
+    <style>
+      *{margin:0;padding:0;box-sizing:border-box}
+      body{font-family:'Inter',sans-serif;background:#0f172a;color:#e2e8f0}
+
+      header{
+        height:40vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        background:radial-gradient(circle at top,#1e293b,#020617)
+      }
+      header h1{font-size:3rem;font-weight:700}
+      header p{color:#94a3b8;margin-top:10px}
+
+      section{max-width:1000px;margin:auto;padding:80px 20px}
+      h2{font-size:2rem;margin-bottom:30px;border-left:4px solid #38bdf8;padding-left:10px}
+
+      .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+
+      .card{background:#1e293b;padding:25px;border-radius:20px;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+      .card:hover{transform:translateY(-10px)}
+
+      .project h3{margin-bottom:10px}
+      .project p{color:#cbd5f5;font-size:.95rem}
+      .project a{display:inline-block;margin-top:10px;color:#38bdf8}
+
+      footer{text-align:center;padding:30px;color:#94a3b8}
+
+      .reveal{opacity:0;transform:translateY(40px);transition:1s}
+      .reveal.show{opacity:1;transform:translateY(0)}
+
+      @media (max-width: 600px) {
+
+        /* HEADER */
+        header {
+          height:38vh;
+          padding:15px;
+        }
+
+        header h1 {
+          font-size:1.6rem;
+          line-height:1.2;
+        }
+
+        header p {
+          font-size:0.85rem;
+          margin-top:6px;
+        }
+
+        /* SECTIONS */
+        section {
+          padding:40px 15px;
+        }
+
+        h2 {
+          font-size:1.35rem;
+          margin-bottom:20px;
+        }
+
+        /* GRID */
+        .grid {
+          grid-template-columns:1fr;
+          gap:12px;
+        }
+
+        /* CARDS */
+        .card {
+          padding:15px;
+          border-radius:12px;
+          font-size:0.9rem;
+        }
+
+        /* PROJECTS */
+        .project h3 {
+          font-size:1rem;
+          margin-bottom:6px;
+        }
+
+        .project p {
+          font-size:0.8rem;
+          line-height:1.3;
+        }
+
+        .project a {
+          font-size:0.85rem;
+        }
+
+        p {
+          font-size:0.9rem;
+          line-height:1.45;
+        }
+
+        .card, p, h2 {
+          margin-left:2px;
+          margin-right:2px;
+        }
+
+        .reveal {
+          transform:translateY(25px);
+          transition:0.7s ease;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <h1>Dema Meerasaad</h1>
+      <p>Fullstack Web Developer | Software Developer | IT</p>
+    </header>
+
+    <section class="reveal">
+      <h2>Über mich / About Me</h2>
+      <p>
+        Webentwicklerin mit IT‑Engineering‑Hintergrund und Erfahrung in realen Projekten,
+        Backend‑Entwicklung, Datenbanken und Systemoptimierung. Fokus auf Laravel, PHP und
+        performante, stabile Webanwendungen.
+      </p>
+      <p style="margin-top:15px;opacity:.8">
+        Web developer with an IT engineering background and hands‑on experience in real projects,
+        backend development, databases, and system optimization. Specialized in Laravel, PHP, and
+        building stable, high‑performance applications.
+      </p>
+    </section>
+
+    <section class="reveal">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">PHP & Laravel</div>
+        <div class="card">MySQL & Datenbanken</div>
+        <div class="card">HTML, CSS, JavaScript</div>
+        <div class="card">REST APIs</div>
+        <div class="card">Git & GitHub</div>
+        <div class="card">WordPress</div>
+        <div class="card">Java, Python, C++, C, C#</div>
+        <div class="card">Cisco Networking (TCP/IP)</div>
+        <div class="card">AI Tools & Prompt Engineering</div>
+        <div class="card">MS Office & ICDL</div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>Projekte / Projects</h2>
+      <div class="grid">
+
+        <div class="card project">
+          <h3>Golden Elite Auto</h3>
+          <p>Professionelle Website für ein Auto-Unternehmen. Backend, Datenbank & Hosting.</p>
+          <p style="opacity:.8">Professional website for an automotive company. Backend, database & hosting.</p>
+          <p><strong>Technologien:</strong> PHP, Laravel, MySQL</p>
+          <a href="https://goldeneliteauto.com" target="_blank">Live Website →</a>
+        </div>
+
+        <div class="card project">
+          <h3>E-Commerce Website</h3>
+          <p>Online-Shop mit Produktverwaltung & Benutzerfunktionen.</p>
+          <p style="opacity:.8">Online shop with product management & user features.</p>
+          <p><strong>Technologien:</strong> PHP, MySQL</p>
+        </div>
+
+        <div class="card project">
+          <h3>Student Portal</h3>
+          <p>Plattform für Vorlesungsdownloads & Studierendenanmeldung.</p>
+          <p style="opacity:.8">Platform for lecture downloads & student registration.</p>
+          <p><strong>Technologien:</strong> PHP, MySQL</p>
+        </div>
+
+        <div class="card project">
+          <h3>Online Payment System</h3>
+          <p>System für Internet-Rechnungszahlungen.</p>
+          <p style="opacity:.8">System for online invoice payments.</p>
+          <p><strong>Technologien:</strong> PHP</p>
+        </div>
+
+      </div>
+    </section>
+    
+    <section class="reveal">
+      <h2>Warum ich? / Why Me?</h2>
+      <div class="grid">
+        <div class="card">Praxis-Erfahrung in echten Projekten<br><span style="opacity:.7">Hands-on experience in real projects</span></div>
+        <div class="card">Starker Backend-Fokus<br><span style="opacity:.7">Strong backend focus</span></div>
+        <div class="card">IT-Studium (Bachelor)<br><span style="opacity:.7">Bachelor in IT Engineering</span></div>
+        <div class="card">Sehr gute Deutsch- & Englischkenntnisse<br><span style="opacity:.7">Excellent German & English skills</span></div>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <h2>Kontakt / Contact</h2>
+      <div class="grid">
+        <div class="card">Email: demameerasaad@gmail.com</div>
+        <div class="card">LinkedIn: Dema Meerasaad</div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Dema Meerasaad</p>
+    </footer>
+
+    <script>
+      const reveals=document.querySelectorAll('.reveal');
+      function showOnScroll(){
+        const trigger=window.innerHeight*0.85;
+        reveals.forEach(el=>{
+          const top=el.getBoundingClientRect().top;
+          if(top<trigger){el.classList.add('show')}
+        })
+      }
+      window.addEventListener('scroll',showOnScroll);
+      showOnScroll();
+    </script>
+
+  </body>
+</html>
